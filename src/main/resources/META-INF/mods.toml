@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="langlock"
+version="1.0.0"
+displayName="Language Lock"
+description='Limita el selector de idioma a English (US) y Español (España). Obligatorio en cliente y servidor.'
+
+[[dependencies.langlock]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.langlock]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
